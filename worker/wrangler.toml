@@ -1,0 +1,9 @@
+name = "small-block-af75"
+main = "src/index.ts"
+compatibility_date = "2025-05-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "my-farm-db"
+database_id = "7fc88323-db38-42ee-a9ec-f69047e86f7c"
+
